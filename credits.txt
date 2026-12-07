@@ -1,0 +1,60 @@
+VRReload - third-party model credits (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/)
+
+M9 pistol model: based on "Beretta M9" (https://sketchfab.com/3d-models/beretta-m9-d1200d9aa28f466484f7d3fdd7724e76)
+by emran.bayati (https://sketchfab.com/emran.bayati), licensed under CC BY 4.0.
+Changes: converted to DirectX .x, rescaled/realigned, split into frame/slide/magazine, texture resized.
+
+M16 rifle model: based on "M16 A4" (https://sketchfab.com/3d-models/m16-a4-e6e96d6214c24134999691d22933c5c7)
+by Gintoki1234 (https://sketchfab.com/Gintoki1234), licensed under CC BY 4.0.
+Changes: converted to DirectX .x, rescaled/realigned, split into body/charging handle/magazine,
+loose cartridges removed, textures combined into one atlas.
+
+M14 rifle model: based on "M14 | High Poly | PBR | FBX" (https://sketchfab.com/3d-models/m14-high-poly-pbr-fbx-d5d0198fef4843c392d280837f74ad66)
+by Stein Games (https://sketchfab.com/steingames), licensed under CC BY 4.0.
+Changes: converted to DirectX .x, rescaled/realigned, split into stock/operating rod+bolt/magazine, textures combined into one atlas.
+
+M1911 pistol model: based on "M1911 pistol" (https://sketchfab.com/3d-models/m1911-pistol-80a0b8a6c4314da4a7b3a7cfe6cec1d4)
+by e.belous (https://sketchfab.com/egorbelous), licensed under CC BY 4.0.
+Changes: converted to DirectX .x, one of the two included guns used, rescaled/realigned, split into frame/slide/magazine,
+textures combined into one atlas.
+
+Desert Eagle pistol model: based on "Desert Eagle (Game Ready)" (https://sketchfab.com/3d-models/desert-eagle-game-ready-8bccffaefdb44e7da9e5ff5d896f8bc7)
+by Yolan Goedertier (https://sketchfab.com/y.goedertier), licensed under CC BY 4.0.
+Changes: converted to DirectX .x, mirrored, rescaled/realigned, split into frame/slide/magazine, magazine lengthened,
+filler block added behind the barrel, texture resized.
+
+Mossberg 590 shotgun model: based on "Mossberg 590" (https://sketchfab.com/3d-models/mossberg-590-ffce30fd3442457ab4d41f88096864ef)
+by FPReloads (https://sketchfab.com/FPReloads), licensed under CC BY 4.0.
+Changes: converted to DirectX .x, shell removed, rescaled/realigned, pump split out, material colours baked to a texture; sawn-off variant cut down and capped.
+
+Colt Python revolver model: based on "Colt Python" (https://sketchfab.com/3d-models/colt-python-e47be5f609ef415f97b51b264cd16259)
+by H.E.C.U Models (https://sketchfab.com/H.E.C.U), licensed under CC BY 4.0.
+Changes: converted to DirectX .x, rescaled/realigned.
+
+S&W 629 revolver model: based on "Low-Poly S&W 629 Stealth Hunter" (https://sketchfab.com/3d-models/low-poly-sw-629-stealth-hunter-eca69c548fbf43d7a2a448801b8c7b2c)
+by Kaan (https://sketchfab.com/KaansArsenal), licensed under CC BY 4.0.
+Changes: converted to DirectX .x, duplicate parts removed, rescaled/realigned, material colours baked to a texture.
+
+.38 snub nose revolver model: based on ".38 Snub Nose Revolver" (https://sketchfab.com/3d-models/38-snub-nose-revolver-ec633e69247e4ab29c8a38783027e8fb)
+by Brendan (https://sketchfab.com/Brendan52), licensed under CC BY 4.0.
+Changes: converted to DirectX .x, rescaled/realigned, texture resized.
+
+Hunting rifle model: based on "Remington 700" (https://sketchfab.com/3d-models/remington-700-18e677a010f2483099317d2d4731dff3)
+by calico16 (https://sketchfab.com/calico16), licensed under CC BY 4.0.
+Changes: converted to DirectX .x, bolt split into its own part with bolt-open variants, rescaled/realigned, material colours baked to a texture.
+
+Varmint rifle model: based on "Remington 700 Police Tactical" (https://sketchfab.com/3d-models/remington-700-police-tactical-d14f459bf31f47df887e107f86645318)
+by calico16 (https://sketchfab.com/calico16), licensed under CC BY 4.0.
+Changes: converted to DirectX .x, bolt split into its own part with bolt-open variants, rescaled/realigned, material colours baked to a texture.
+
+M24 rifle model: based on "M24 Bounty Hunter Sniper Rifle" (https://sketchfab.com/3d-models/m24-bounty-hunter-sniper-rifle-d40e74e2259549f5b025807163f1028c)
+by Naudaff3D (https://sketchfab.com/Naudaff3D), licensed under CC BY 4.0.
+Changes: converted to DirectX .x, scope removed, mirrored (right-hand bolt), rescaled/realigned, textures and material colours combined into one atlas.
+
+Mini-14 rifle model: based on "Mini-14 (Ranch Rifle)" (https://sketchfab.com/3d-models/mini-14-ranch-rifle-13e1ad39cab9467a9791e9dbde69c19b)
+by 8sianDude (https://sketchfab.com/haoliu95), licensed under CC BY 4.0.
+Changes: converted to DirectX .x, scope, spare magazine and loose rounds removed, mirrored (right-hand op rod), rescaled/realigned, texture resized.
+
+Mossberg 590 Mariner model (JS-3T shotgun): based on "Mossberg 590 Mariner" (https://sketchfab.com/3d-models/mossberg-590-mariner-dc5b2d69587344229b60b1a7dbe07a81)
+by 8sianDude (https://sketchfab.com/haoliu95), licensed under CC BY 4.0.
+Changes: converted to DirectX .x, pump split into its own part with pump-stroke variants, rescaled/realigned, textures resized into one atlas.

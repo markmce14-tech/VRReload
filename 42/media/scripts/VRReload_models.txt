@@ -1,0 +1,2969 @@
+module Base
+{
+    /* VRReload models. Gun meshes converted from CC BY 4.0 Sketchfab models (see VRReload credits.txt),
+       aligned to the vanilla meshes so vanilla attachment points (muzzle, scopes, hands) still fit. */
+
+    model VRReload_M9
+    {
+        mesh = weapons/firearm/VRReload_M9,
+        texture = weapons/firearm/VRReload_M9,
+        attachment muzzle
+        {
+            offset = 0.0 0.1443 -0.0279,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.044 -0.04,
+            rotate = 1.0 1.0 1.0,
+            scale = 0.85,
+        }
+        attachment gunlight
+        {
+            offset = 0.0 0.0973 0.0048,
+            rotate = 0.0 0.0 0.0,
+            scale = 0.6699,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0503 -0.0458,
+            rotate = 180.0 0.0 -180.0,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.0915 -0.0053,
+            rotate = 0.0 0.0 0.0,
+            scale = 0.875,
+        }
+        attachment world
+        {
+            offset = -0.009 0.062 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0338 0.0424 0.0,
+            rotate = 90.0008 1.1964 -90.0396,
+        }
+    }
+
+    model VRReload_M9_NoMag
+    {
+        mesh = weapons/firearm/VRReload_M9_NoMag,
+        texture = weapons/firearm/VRReload_M9,
+        attachment muzzle
+        {
+            offset = 0.0 0.1443 -0.0279,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.044 -0.04,
+            rotate = 1.0 1.0 1.0,
+            scale = 0.85,
+        }
+        attachment gunlight
+        {
+            offset = 0.0 0.0973 0.0048,
+            rotate = 0.0 0.0 0.0,
+            scale = 0.6699,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0503 -0.0458,
+            rotate = 180.0 0.0 -180.0,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.0915 -0.0053,
+            rotate = 0.0 0.0 0.0,
+            scale = 0.875,
+        }
+        attachment world
+        {
+            offset = -0.009 0.062 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0338 0.0424 0.0,
+            rotate = 90.0008 1.1964 -90.0396,
+        }
+    }
+
+    model VRReload_M9_Back
+    {
+        mesh = weapons/firearm/VRReload_M9_Back,
+        texture = weapons/firearm/VRReload_M9,
+        attachment muzzle
+        {
+            offset = 0.0 0.1443 -0.0279,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.044 -0.04,
+            rotate = 1.0 1.0 1.0,
+            scale = 0.85,
+        }
+        attachment gunlight
+        {
+            offset = 0.0 0.0973 0.0048,
+            rotate = 0.0 0.0 0.0,
+            scale = 0.6699,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0503 -0.0458,
+            rotate = 180.0 0.0 -180.0,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.0915 -0.0053,
+            rotate = 0.0 0.0 0.0,
+            scale = 0.875,
+        }
+        attachment world
+        {
+            offset = -0.009 0.062 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0338 0.0424 0.0,
+            rotate = 90.0008 1.1964 -90.0396,
+        }
+    }
+
+    model VRReload_M9_Back_NoMag
+    {
+        mesh = weapons/firearm/VRReload_M9_Back_NoMag,
+        texture = weapons/firearm/VRReload_M9,
+        attachment muzzle
+        {
+            offset = 0.0 0.1443 -0.0279,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.044 -0.04,
+            rotate = 1.0 1.0 1.0,
+            scale = 0.85,
+        }
+        attachment gunlight
+        {
+            offset = 0.0 0.0973 0.0048,
+            rotate = 0.0 0.0 0.0,
+            scale = 0.6699,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0503 -0.0458,
+            rotate = 180.0 0.0 -180.0,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.0915 -0.0053,
+            rotate = 0.0 0.0 0.0,
+            scale = 0.875,
+        }
+        attachment world
+        {
+            offset = -0.009 0.062 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0338 0.0424 0.0,
+            rotate = 90.0008 1.1964 -90.0396,
+        }
+    }
+
+    model VRReload_M16
+    {
+        mesh = weapons/firearm/VRReload_M16,
+        texture = weapons/firearm/VRReload_M16,
+        attachment muzzle
+        {
+            offset = 0.0 0.3993 0.0237,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0132 0.0683,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 -0.0002 0.0678,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1536 -0.0036,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.035,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.0166 0.0552,
+            rotate = 180.0 0.0 -180.0,
+            scale = 1.0,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.234 0.002,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment world
+        {
+            offset = 0.02 0.13 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_M16_NoMag
+    {
+        mesh = weapons/firearm/VRReload_M16_NoMag,
+        texture = weapons/firearm/VRReload_M16,
+        attachment muzzle
+        {
+            offset = 0.0 0.3993 0.0237,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0132 0.0683,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 -0.0002 0.0678,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1536 -0.0036,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.035,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.0166 0.0552,
+            rotate = 180.0 0.0 -180.0,
+            scale = 1.0,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.234 0.002,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment world
+        {
+            offset = 0.02 0.13 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_M16_Back
+    {
+        mesh = weapons/firearm/VRReload_M16_Back,
+        texture = weapons/firearm/VRReload_M16,
+        attachment muzzle
+        {
+            offset = 0.0 0.3993 0.0237,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0132 0.0683,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 -0.0002 0.0678,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1536 -0.0036,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.035,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.0166 0.0552,
+            rotate = 180.0 0.0 -180.0,
+            scale = 1.0,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.234 0.002,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment world
+        {
+            offset = 0.02 0.13 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_M16_Back_NoMag
+    {
+        mesh = weapons/firearm/VRReload_M16_Back_NoMag,
+        texture = weapons/firearm/VRReload_M16,
+        attachment muzzle
+        {
+            offset = 0.0 0.3993 0.0237,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0132 0.0683,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 -0.0002 0.0678,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1536 -0.0036,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.035,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.0166 0.0552,
+            rotate = 180.0 0.0 -180.0,
+            scale = 1.0,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.234 0.002,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment world
+        {
+            offset = 0.02 0.13 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    /* Flat-top M16 (no carry handle) used while an optic is fitted; optic points lowered onto the rail. */
+    model VRReload_M16_Flat
+    {
+        mesh = weapons/firearm/VRReload_M16_Flat,
+        texture = weapons/firearm/VRReload_M16,
+        attachment muzzle
+        {
+            offset = 0.0 0.3993 0.0237,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0132 0.0469,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 -0.0002 0.0464,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1536 -0.0036,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.035,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.0166 0.0338,
+            rotate = 180.0 0.0 -180.0,
+            scale = 1.0,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.234 0.002,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment world
+        {
+            offset = 0.02 0.13 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+    model VRReload_M16_Flat_NoMag
+    {
+        mesh = weapons/firearm/VRReload_M16_Flat_NoMag,
+        texture = weapons/firearm/VRReload_M16,
+        attachment muzzle
+        {
+            offset = 0.0 0.3993 0.0237,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0132 0.0469,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 -0.0002 0.0464,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1536 -0.0036,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.035,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.0166 0.0338,
+            rotate = 180.0 0.0 -180.0,
+            scale = 1.0,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.234 0.002,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment world
+        {
+            offset = 0.02 0.13 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+    model VRReload_M16_Flat_Back
+    {
+        mesh = weapons/firearm/VRReload_M16_Flat_Back,
+        texture = weapons/firearm/VRReload_M16,
+        attachment muzzle
+        {
+            offset = 0.0 0.3993 0.0237,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0132 0.0469,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 -0.0002 0.0464,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1536 -0.0036,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.035,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.0166 0.0338,
+            rotate = 180.0 0.0 -180.0,
+            scale = 1.0,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.234 0.002,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment world
+        {
+            offset = 0.02 0.13 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+    model VRReload_M16_Flat_Back_NoMag
+    {
+        mesh = weapons/firearm/VRReload_M16_Flat_Back_NoMag,
+        texture = weapons/firearm/VRReload_M16,
+        attachment muzzle
+        {
+            offset = 0.0 0.3993 0.0237,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0132 0.0469,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 -0.0002 0.0464,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1536 -0.0036,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.035,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.0166 0.0338,
+            rotate = 180.0 0.0 -180.0,
+            scale = 1.0,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.234 0.002,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment world
+        {
+            offset = 0.02 0.13 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+    model VRReload_M9MagHand
+    {
+        mesh = weapons/firearm/VRReload_M9Mag,
+        texture = weapons/firearm/VRReload_M9,
+        attachment Bip01_Prop2
+        {
+            offset = -0.0338 0.0424 0.0,
+            rotate = 90.0008 1.1964 -90.0396,
+        }
+    }
+
+    model VRReload_M16MagHand
+    {
+        mesh = weapons/firearm/VRReload_M16Mag,
+        texture = weapons/firearm/VRReload_M16,
+        attachment Bip01_Prop2
+        {
+            offset = -0.0338 0.0424 0.0,
+            rotate = 90.0008 1.1964 -90.0396,
+        }
+    }
+
+    model VRReload_ShellHand
+    {
+        mesh = WorldItems/ShotGunShells,
+        texture = WorldItems/ShotGunShells,
+        scale = 0.6,
+        attachment Bip01_Prop2
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop1
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+    }
+
+    /* ==== generated by tools/models_txt.py - edit there ==== */
+
+    model VRReload_M14
+    {
+        mesh = weapons/firearm/VRReload_M14,
+        texture = weapons/firearm/VRReload_M14,
+        attachment muzzle
+        {
+            offset = 0.0 0.5004 0.0297,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.046 0.0721,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.1139 0.0551,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1415 -0.0198,
+            rotate = 4.5736 0.0 0.0,
+            scale = 1.0554,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.068 0.0535,
+            rotate = 180.0 0.0 -180.0,
+            scale = 0.8,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.3275 0.005,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment world
+        {
+            offset = 0.0143 0.18 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_M14_NoMag
+    {
+        mesh = weapons/firearm/VRReload_M14_NoMag,
+        texture = weapons/firearm/VRReload_M14,
+        attachment muzzle
+        {
+            offset = 0.0 0.5004 0.0297,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.046 0.0721,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.1139 0.0551,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1415 -0.0198,
+            rotate = 4.5736 0.0 0.0,
+            scale = 1.0554,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.068 0.0535,
+            rotate = 180.0 0.0 -180.0,
+            scale = 0.8,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.3275 0.005,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment world
+        {
+            offset = 0.0143 0.18 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_M14_Back
+    {
+        mesh = weapons/firearm/VRReload_M14_Back,
+        texture = weapons/firearm/VRReload_M14,
+        attachment muzzle
+        {
+            offset = 0.0 0.5004 0.0297,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.046 0.0721,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.1139 0.0551,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1415 -0.0198,
+            rotate = 4.5736 0.0 0.0,
+            scale = 1.0554,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.068 0.0535,
+            rotate = 180.0 0.0 -180.0,
+            scale = 0.8,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.3275 0.005,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment world
+        {
+            offset = 0.0143 0.18 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_M14_Back_NoMag
+    {
+        mesh = weapons/firearm/VRReload_M14_Back_NoMag,
+        texture = weapons/firearm/VRReload_M14,
+        attachment muzzle
+        {
+            offset = 0.0 0.5004 0.0297,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.046 0.0721,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.1139 0.0551,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1415 -0.0198,
+            rotate = 4.5736 0.0 0.0,
+            scale = 1.0554,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.068 0.0535,
+            rotate = 180.0 0.0 -180.0,
+            scale = 0.8,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.3275 0.005,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment world
+        {
+            offset = 0.0143 0.18 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_M14_Back1
+    {
+        mesh = weapons/firearm/VRReload_M14_Back1,
+        texture = weapons/firearm/VRReload_M14,
+        attachment muzzle
+        {
+            offset = 0.0 0.5004 0.0297,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.046 0.0721,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.1139 0.0551,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1415 -0.0198,
+            rotate = 4.5736 0.0 0.0,
+            scale = 1.0554,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.068 0.0535,
+            rotate = 180.0 0.0 -180.0,
+            scale = 0.8,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.3275 0.005,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment world
+        {
+            offset = 0.0143 0.18 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_M14_Back1_NoMag
+    {
+        mesh = weapons/firearm/VRReload_M14_Back1_NoMag,
+        texture = weapons/firearm/VRReload_M14,
+        attachment muzzle
+        {
+            offset = 0.0 0.5004 0.0297,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.046 0.0721,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.1139 0.0551,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1415 -0.0198,
+            rotate = 4.5736 0.0 0.0,
+            scale = 1.0554,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.068 0.0535,
+            rotate = 180.0 0.0 -180.0,
+            scale = 0.8,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.3275 0.005,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment world
+        {
+            offset = 0.0143 0.18 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_M14_Back2
+    {
+        mesh = weapons/firearm/VRReload_M14_Back2,
+        texture = weapons/firearm/VRReload_M14,
+        attachment muzzle
+        {
+            offset = 0.0 0.5004 0.0297,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.046 0.0721,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.1139 0.0551,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1415 -0.0198,
+            rotate = 4.5736 0.0 0.0,
+            scale = 1.0554,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.068 0.0535,
+            rotate = 180.0 0.0 -180.0,
+            scale = 0.8,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.3275 0.005,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment world
+        {
+            offset = 0.0143 0.18 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_M14_Back2_NoMag
+    {
+        mesh = weapons/firearm/VRReload_M14_Back2_NoMag,
+        texture = weapons/firearm/VRReload_M14,
+        attachment muzzle
+        {
+            offset = 0.0 0.5004 0.0297,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.046 0.0721,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.1139 0.0551,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1415 -0.0198,
+            rotate = 4.5736 0.0 0.0,
+            scale = 1.0554,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.068 0.0535,
+            rotate = 180.0 0.0 -180.0,
+            scale = 0.8,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.3275 0.005,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment world
+        {
+            offset = 0.0143 0.18 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_M14MagHand
+    {
+        mesh = weapons/firearm/VRReload_M14Mag,
+        texture = weapons/firearm/VRReload_M14,
+        attachment Bip01_Prop2
+        {
+            offset = -0.0338 0.0424 0.0,
+            rotate = 90.0008 1.1964 -90.0396,
+        }
+    }
+
+    model VRReload_M1911
+    {
+        mesh = weapons/firearm/VRReload_M1911,
+        texture = weapons/firearm/VRReload_M1911,
+        attachment muzzle
+        {
+            offset = 0.0 0.1432 -0.0225,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment reddot
+        {
+            offset = 0.001 0.0571 -0.0358,
+            rotate = 1.0 1.0 1.0,
+            scale = 0.86,
+        }
+        attachment gunlight
+        {
+            offset = 0.0 0.0997 0.0132,
+            rotate = 0.0 0.0 0.0,
+            scale = 0.775,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.038 -0.0426,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.09 0.008,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment world
+        {
+            offset = 0.0 0.09 0.008,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0338 0.0424 0.0,
+            rotate = 90.0008 1.1964 -90.0396,
+        }
+    }
+
+    model VRReload_M1911_NoMag
+    {
+        mesh = weapons/firearm/VRReload_M1911_NoMag,
+        texture = weapons/firearm/VRReload_M1911,
+        attachment muzzle
+        {
+            offset = 0.0 0.1432 -0.0225,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment reddot
+        {
+            offset = 0.001 0.0571 -0.0358,
+            rotate = 1.0 1.0 1.0,
+            scale = 0.86,
+        }
+        attachment gunlight
+        {
+            offset = 0.0 0.0997 0.0132,
+            rotate = 0.0 0.0 0.0,
+            scale = 0.775,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.038 -0.0426,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.09 0.008,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment world
+        {
+            offset = 0.0 0.09 0.008,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0338 0.0424 0.0,
+            rotate = 90.0008 1.1964 -90.0396,
+        }
+    }
+
+    model VRReload_M1911_Back
+    {
+        mesh = weapons/firearm/VRReload_M1911_Back,
+        texture = weapons/firearm/VRReload_M1911,
+        attachment muzzle
+        {
+            offset = 0.0 0.1432 -0.0225,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment reddot
+        {
+            offset = 0.001 0.0571 -0.0358,
+            rotate = 1.0 1.0 1.0,
+            scale = 0.86,
+        }
+        attachment gunlight
+        {
+            offset = 0.0 0.0997 0.0132,
+            rotate = 0.0 0.0 0.0,
+            scale = 0.775,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.038 -0.0426,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.09 0.008,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment world
+        {
+            offset = 0.0 0.09 0.008,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0338 0.0424 0.0,
+            rotate = 90.0008 1.1964 -90.0396,
+        }
+    }
+
+    model VRReload_M1911_Back_NoMag
+    {
+        mesh = weapons/firearm/VRReload_M1911_Back_NoMag,
+        texture = weapons/firearm/VRReload_M1911,
+        attachment muzzle
+        {
+            offset = 0.0 0.1432 -0.0225,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment reddot
+        {
+            offset = 0.001 0.0571 -0.0358,
+            rotate = 1.0 1.0 1.0,
+            scale = 0.86,
+        }
+        attachment gunlight
+        {
+            offset = 0.0 0.0997 0.0132,
+            rotate = 0.0 0.0 0.0,
+            scale = 0.775,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.038 -0.0426,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.09 0.008,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment world
+        {
+            offset = 0.0 0.09 0.008,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0338 0.0424 0.0,
+            rotate = 90.0008 1.1964 -90.0396,
+        }
+    }
+
+    model VRReload_M1911MagHand
+    {
+        mesh = weapons/firearm/VRReload_M1911Mag,
+        texture = weapons/firearm/VRReload_M1911,
+        attachment Bip01_Prop2
+        {
+            offset = -0.0338 0.0424 0.0,
+            rotate = 90.0008 1.1964 -90.0396,
+        }
+    }
+
+    model VRReload_DEagle
+    {
+        mesh = weapons/firearm/VRReload_DEagle,
+        texture = weapons/firearm/VRReload_DEagle,
+        attachment muzzle
+        {
+            offset = 0.0 0.1466 -0.0236,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment reddot
+        {
+            offset = 0.001 0.044 -0.04,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment gunlight
+        {
+            offset = 0.0 0.0953 0.0227,
+            rotate = 0.0 0.0 0.0,
+            scale = 0.775,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0324 -0.0495,
+            rotate = 180.0 0.0 -180.0,
+            scale = 1.285,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.0968 0.0141,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment world
+        {
+            offset = -0.011 0.067 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0338 0.0424 0.0,
+            rotate = 90.0008 1.1964 -90.0396,
+        }
+    }
+
+    model VRReload_DEagle_NoMag
+    {
+        mesh = weapons/firearm/VRReload_DEagle_NoMag,
+        texture = weapons/firearm/VRReload_DEagle,
+        attachment muzzle
+        {
+            offset = 0.0 0.1466 -0.0236,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment reddot
+        {
+            offset = 0.001 0.044 -0.04,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment gunlight
+        {
+            offset = 0.0 0.0953 0.0227,
+            rotate = 0.0 0.0 0.0,
+            scale = 0.775,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0324 -0.0495,
+            rotate = 180.0 0.0 -180.0,
+            scale = 1.285,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.0968 0.0141,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment world
+        {
+            offset = -0.011 0.067 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0338 0.0424 0.0,
+            rotate = 90.0008 1.1964 -90.0396,
+        }
+    }
+
+    model VRReload_DEagle_Back
+    {
+        mesh = weapons/firearm/VRReload_DEagle_Back,
+        texture = weapons/firearm/VRReload_DEagle,
+        attachment muzzle
+        {
+            offset = 0.0 0.1466 -0.0236,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment reddot
+        {
+            offset = 0.001 0.044 -0.04,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment gunlight
+        {
+            offset = 0.0 0.0953 0.0227,
+            rotate = 0.0 0.0 0.0,
+            scale = 0.775,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0324 -0.0495,
+            rotate = 180.0 0.0 -180.0,
+            scale = 1.285,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.0968 0.0141,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment world
+        {
+            offset = -0.011 0.067 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0338 0.0424 0.0,
+            rotate = 90.0008 1.1964 -90.0396,
+        }
+    }
+
+    model VRReload_DEagle_Back_NoMag
+    {
+        mesh = weapons/firearm/VRReload_DEagle_Back_NoMag,
+        texture = weapons/firearm/VRReload_DEagle,
+        attachment muzzle
+        {
+            offset = 0.0 0.1466 -0.0236,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment reddot
+        {
+            offset = 0.001 0.044 -0.04,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment gunlight
+        {
+            offset = 0.0 0.0953 0.0227,
+            rotate = 0.0 0.0 0.0,
+            scale = 0.775,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0324 -0.0495,
+            rotate = 180.0 0.0 -180.0,
+            scale = 1.285,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.0968 0.0141,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment world
+        {
+            offset = -0.011 0.067 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0338 0.0424 0.0,
+            rotate = 90.0008 1.1964 -90.0396,
+        }
+    }
+
+    model VRReload_DEagleMagHand
+    {
+        mesh = weapons/firearm/VRReload_DEagleMag,
+        texture = weapons/firearm/VRReload_DEagle,
+        attachment Bip01_Prop2
+        {
+            offset = -0.0338 0.0424 0.0,
+            rotate = 90.0008 1.1964 -90.0396,
+        }
+    }
+
+    model VRReload_M590
+    {
+        mesh = weapons/firearm/VRReload_M590,
+        texture = weapons/firearm/VRReload_M590,
+        attachment muzzle
+        {
+            offset = 0.0 0.4461 0.0262,
+            rotate = -90.0 0.0 180.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0379 0.0402,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.0426 0.0499,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1776 -0.0445,
+            rotate = 10.0 0.0 0.0,
+            scale = 1.2998,
+        }
+        attachment world
+        {
+            offset = 0.0158 0.166 0.0,
+            rotate = -180.0 1.0 -180.0,
+        }
+        attachment choketube
+        {
+            offset = 0.0 0.3732 0.0254,
+            rotate = -180.0 0.0 -180.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_M590_Back1
+    {
+        mesh = weapons/firearm/VRReload_M590_Back1,
+        texture = weapons/firearm/VRReload_M590,
+        attachment muzzle
+        {
+            offset = 0.0 0.4461 0.0262,
+            rotate = -90.0 0.0 180.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0379 0.0402,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.0426 0.0499,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1776 -0.0445,
+            rotate = 10.0 0.0 0.0,
+            scale = 1.2998,
+        }
+        attachment world
+        {
+            offset = 0.0158 0.166 0.0,
+            rotate = -180.0 1.0 -180.0,
+        }
+        attachment choketube
+        {
+            offset = 0.0 0.3732 0.0254,
+            rotate = -180.0 0.0 -180.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_M590_Back2
+    {
+        mesh = weapons/firearm/VRReload_M590_Back2,
+        texture = weapons/firearm/VRReload_M590,
+        attachment muzzle
+        {
+            offset = 0.0 0.4461 0.0262,
+            rotate = -90.0 0.0 180.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0379 0.0402,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.0426 0.0499,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1776 -0.0445,
+            rotate = 10.0 0.0 0.0,
+            scale = 1.2998,
+        }
+        attachment world
+        {
+            offset = 0.0158 0.166 0.0,
+            rotate = -180.0 1.0 -180.0,
+        }
+        attachment choketube
+        {
+            offset = 0.0 0.3732 0.0254,
+            rotate = -180.0 0.0 -180.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_M590_Back
+    {
+        mesh = weapons/firearm/VRReload_M590_Back,
+        texture = weapons/firearm/VRReload_M590,
+        attachment muzzle
+        {
+            offset = 0.0 0.4461 0.0262,
+            rotate = -90.0 0.0 180.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0379 0.0402,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.0426 0.0499,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1776 -0.0445,
+            rotate = 10.0 0.0 0.0,
+            scale = 1.2998,
+        }
+        attachment world
+        {
+            offset = 0.0158 0.166 0.0,
+            rotate = -180.0 1.0 -180.0,
+        }
+        attachment choketube
+        {
+            offset = 0.0 0.3732 0.0254,
+            rotate = -180.0 0.0 -180.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_Python
+    {
+        mesh = weapons/firearm/VRReload_Python,
+        texture = weapons/firearm/VRReload_Python,
+        attachment muzzle
+        {
+            offset = 0.0 0.1444 -0.0297,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0573 -0.0502,
+            rotate = -180.0 0.0 -180.0,
+            scale = 0.845,
+        }
+        attachment reddot
+        {
+            offset = 0.0006 0.067 -0.0386,
+            rotate = 1.0 1.0 1.0,
+            scale = 0.5363,
+        }
+        attachment world
+        {
+            offset = -0.0136 0.069 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0542 0.0363 0.0009,
+            rotate = 90.0038 0.2177 -90.9911,
+        }
+    }
+
+    model VRReload_Python_Open
+    {
+        mesh = weapons/firearm/VRReload_Python_Open,
+        texture = weapons/firearm/VRReload_Python,
+        attachment muzzle
+        {
+            offset = 0.0 0.1444 -0.0297,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0573 -0.0502,
+            rotate = -180.0 0.0 -180.0,
+            scale = 0.845,
+        }
+        attachment reddot
+        {
+            offset = 0.0006 0.067 -0.0386,
+            rotate = 1.0 1.0 1.0,
+            scale = 0.5363,
+        }
+        attachment world
+        {
+            offset = -0.0136 0.069 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0542 0.0363 0.0009,
+            rotate = 90.0038 0.2177 -90.9911,
+        }
+    }
+
+    model VRReload_SW629
+    {
+        mesh = weapons/firearm/VRReload_SW629,
+        texture = weapons/firearm/VRReload_SW629,
+        attachment muzzle
+        {
+            offset = 0.0 0.1734 -0.0271,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0575 -0.0433,
+            rotate = 0.0 180.0 0.0,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.0515 -0.0308,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.0,
+        }
+        attachment world
+        {
+            offset = -0.0128 0.081 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0542 0.0363 0.0009,
+            rotate = 90.0038 0.2177 -90.9911,
+        }
+    }
+
+    model VRReload_SW629_Open
+    {
+        mesh = weapons/firearm/VRReload_SW629_Open,
+        texture = weapons/firearm/VRReload_SW629,
+        attachment muzzle
+        {
+            offset = 0.0 0.1734 -0.0271,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0575 -0.0433,
+            rotate = 0.0 180.0 0.0,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.0515 -0.0308,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.0,
+        }
+        attachment world
+        {
+            offset = -0.0128 0.081 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0542 0.0363 0.0009,
+            rotate = 90.0038 0.2177 -90.9911,
+        }
+    }
+
+    model VRReload_Snub
+    {
+        mesh = weapons/firearm/VRReload_Snub,
+        texture = weapons/firearm/VRReload_Snub,
+        attachment muzzle
+        {
+            offset = 0.0 0.1129 -0.0271,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0464 -0.0452,
+            rotate = 180.0 -0.2502 180.0,
+            scale = 0.89,
+        }
+        attachment world
+        {
+            offset = -0.0119 0.058 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0542 0.0363 0.0009,
+            rotate = 90.0038 0.2177 -90.9911,
+        }
+    }
+
+    model VRReload_Snub_Open
+    {
+        mesh = weapons/firearm/VRReload_Snub_Open,
+        texture = weapons/firearm/VRReload_Snub,
+        attachment muzzle
+        {
+            offset = 0.0 0.1129 -0.0271,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0464 -0.0452,
+            rotate = 180.0 -0.2502 180.0,
+            scale = 0.89,
+        }
+        attachment world
+        {
+            offset = -0.0119 0.058 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0542 0.0363 0.0009,
+            rotate = 90.0038 0.2177 -90.9911,
+        }
+    }
+
+    model VRReload_HuntingRifle
+    {
+        mesh = weapons/firearm/VRReload_HuntingRifle,
+        texture = weapons/firearm/VRReload_HuntingRifle,
+        attachment muzzle
+        {
+            offset = 0.0 0.4968 0.0308,
+            rotate = -90.0 0.0 180.0,
+        }
+        attachment bayonnet
+        {
+            offset = 0.0 0.3702 0.013,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0398 0.0491,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.0585 0.0535,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1501 -0.015,
+            rotate = 0.4371 0.0 0.0,
+            scale = 1.1672,
+        }
+        attachment reddot
+        {
+            offset = 0.0 -0.1676 -0.0148,
+            rotate = -180.0 0.0 -180.0,
+            scale = 1.672,
+        }
+        attachment world
+        {
+            offset = 0.012 0.15 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_M24
+    {
+        mesh = weapons/firearm/VRReload_M24,
+        texture = weapons/firearm/VRReload_M24,
+        attachment muzzle
+        {
+            offset = 0.0 0.4968 0.0308,
+            rotate = -90.0 0.0 180.0,
+        }
+        attachment bayonnet
+        {
+            offset = 0.0 0.3702 0.013,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0398 0.0491,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.0585 0.0535,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1501 -0.015,
+            rotate = 0.4371 0.0 0.0,
+            scale = 1.1672,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.402 0.0172,
+            rotate = 180.0 0.0 180.0,
+            scale = 0.75,
+        }
+        attachment reddot
+        {
+            offset = -0.001 0.1366 0.0394,
+            rotate = -180.0 0.0 -180.0,
+            scale = 0.75,
+        }
+        attachment world
+        {
+            offset = 0.012 0.15 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_HuntingRifle_Back1
+    {
+        mesh = weapons/firearm/VRReload_HuntingRifle_Back1,
+        texture = weapons/firearm/VRReload_HuntingRifle,
+        attachment muzzle
+        {
+            offset = 0.0 0.4968 0.0308,
+            rotate = -90.0 0.0 180.0,
+        }
+        attachment bayonnet
+        {
+            offset = 0.0 0.3702 0.013,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0398 0.0491,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.0585 0.0535,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1501 -0.015,
+            rotate = 0.4371 0.0 0.0,
+            scale = 1.1672,
+        }
+        attachment reddot
+        {
+            offset = 0.0 -0.1676 -0.0148,
+            rotate = -180.0 0.0 -180.0,
+            scale = 1.672,
+        }
+        attachment world
+        {
+            offset = 0.012 0.15 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_HuntingRifle_Back2
+    {
+        mesh = weapons/firearm/VRReload_HuntingRifle_Back2,
+        texture = weapons/firearm/VRReload_HuntingRifle,
+        attachment muzzle
+        {
+            offset = 0.0 0.4968 0.0308,
+            rotate = -90.0 0.0 180.0,
+        }
+        attachment bayonnet
+        {
+            offset = 0.0 0.3702 0.013,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0398 0.0491,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.0585 0.0535,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1501 -0.015,
+            rotate = 0.4371 0.0 0.0,
+            scale = 1.1672,
+        }
+        attachment reddot
+        {
+            offset = 0.0 -0.1676 -0.0148,
+            rotate = -180.0 0.0 -180.0,
+            scale = 1.672,
+        }
+        attachment world
+        {
+            offset = 0.012 0.15 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_HuntingRifle_Back
+    {
+        mesh = weapons/firearm/VRReload_HuntingRifle_Back,
+        texture = weapons/firearm/VRReload_HuntingRifle,
+        attachment muzzle
+        {
+            offset = 0.0 0.4968 0.0308,
+            rotate = -90.0 0.0 180.0,
+        }
+        attachment bayonnet
+        {
+            offset = 0.0 0.3702 0.013,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0398 0.0491,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.0585 0.0535,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1501 -0.015,
+            rotate = 0.4371 0.0 0.0,
+            scale = 1.1672,
+        }
+        attachment reddot
+        {
+            offset = 0.0 -0.1676 -0.0148,
+            rotate = -180.0 0.0 -180.0,
+            scale = 1.672,
+        }
+        attachment world
+        {
+            offset = 0.012 0.15 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_M24_Back1
+    {
+        mesh = weapons/firearm/VRReload_M24_Back1,
+        texture = weapons/firearm/VRReload_M24,
+        attachment muzzle
+        {
+            offset = 0.0 0.4968 0.0308,
+            rotate = -90.0 0.0 180.0,
+        }
+        attachment bayonnet
+        {
+            offset = 0.0 0.3702 0.013,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0398 0.0491,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.0585 0.0535,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1501 -0.015,
+            rotate = 0.4371 0.0 0.0,
+            scale = 1.1672,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.402 0.0172,
+            rotate = 180.0 0.0 180.0,
+            scale = 0.75,
+        }
+        attachment reddot
+        {
+            offset = -0.001 0.1366 0.0394,
+            rotate = -180.0 0.0 -180.0,
+            scale = 0.75,
+        }
+        attachment world
+        {
+            offset = 0.012 0.15 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_M24_Back2
+    {
+        mesh = weapons/firearm/VRReload_M24_Back2,
+        texture = weapons/firearm/VRReload_M24,
+        attachment muzzle
+        {
+            offset = 0.0 0.4968 0.0308,
+            rotate = -90.0 0.0 180.0,
+        }
+        attachment bayonnet
+        {
+            offset = 0.0 0.3702 0.013,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0398 0.0491,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.0585 0.0535,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1501 -0.015,
+            rotate = 0.4371 0.0 0.0,
+            scale = 1.1672,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.402 0.0172,
+            rotate = 180.0 0.0 180.0,
+            scale = 0.75,
+        }
+        attachment reddot
+        {
+            offset = -0.001 0.1366 0.0394,
+            rotate = -180.0 0.0 -180.0,
+            scale = 0.75,
+        }
+        attachment world
+        {
+            offset = 0.012 0.15 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_M24_Back
+    {
+        mesh = weapons/firearm/VRReload_M24_Back,
+        texture = weapons/firearm/VRReload_M24,
+        attachment muzzle
+        {
+            offset = 0.0 0.4968 0.0308,
+            rotate = -90.0 0.0 180.0,
+        }
+        attachment bayonnet
+        {
+            offset = 0.0 0.3702 0.013,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0398 0.0491,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.0585 0.0535,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1501 -0.015,
+            rotate = 0.4371 0.0 0.0,
+            scale = 1.1672,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.402 0.0172,
+            rotate = 180.0 0.0 180.0,
+            scale = 0.75,
+        }
+        attachment reddot
+        {
+            offset = -0.001 0.1366 0.0394,
+            rotate = -180.0 0.0 -180.0,
+            scale = 0.75,
+        }
+        attachment world
+        {
+            offset = 0.012 0.15 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_R700T
+    {
+        mesh = weapons/firearm/VRReload_R700T,
+        texture = weapons/firearm/VRReload_R700T,
+        attachment bayonet
+        {
+            offset = 0.0 0.3179 0.0092,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment muzzle
+        {
+            offset = 0.0 0.5065 0.0331,
+            rotate = -90.0 0.0 180.0,
+        }
+        attachment bayonnet
+        {
+            offset = 0.0 0.351 0.016,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0309 0.0536,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.0353,
+        }
+        attachment scope2
+        {
+            offset = -0.0 0.0716 0.0539,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1427 -0.0326,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.0841,
+        }
+        attachment reddot
+        {
+            offset = -0.001 0.1575 0.0347,
+            rotate = -180.0 0.0 -180.0,
+            scale = 0.74,
+        }
+        attachment world
+        {
+            offset = 0.011 0.16 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_R700T_Back1
+    {
+        mesh = weapons/firearm/VRReload_R700T_Back1,
+        texture = weapons/firearm/VRReload_R700T,
+        attachment bayonet
+        {
+            offset = 0.0 0.3179 0.0092,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment muzzle
+        {
+            offset = 0.0 0.5065 0.0331,
+            rotate = -90.0 0.0 180.0,
+        }
+        attachment bayonnet
+        {
+            offset = 0.0 0.351 0.016,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0309 0.0536,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.0353,
+        }
+        attachment scope2
+        {
+            offset = -0.0 0.0716 0.0539,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1427 -0.0326,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.0841,
+        }
+        attachment reddot
+        {
+            offset = -0.001 0.1575 0.0347,
+            rotate = -180.0 0.0 -180.0,
+            scale = 0.74,
+        }
+        attachment world
+        {
+            offset = 0.011 0.16 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_R700T_Back2
+    {
+        mesh = weapons/firearm/VRReload_R700T_Back2,
+        texture = weapons/firearm/VRReload_R700T,
+        attachment bayonet
+        {
+            offset = 0.0 0.3179 0.0092,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment muzzle
+        {
+            offset = 0.0 0.5065 0.0331,
+            rotate = -90.0 0.0 180.0,
+        }
+        attachment bayonnet
+        {
+            offset = 0.0 0.351 0.016,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0309 0.0536,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.0353,
+        }
+        attachment scope2
+        {
+            offset = -0.0 0.0716 0.0539,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1427 -0.0326,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.0841,
+        }
+        attachment reddot
+        {
+            offset = -0.001 0.1575 0.0347,
+            rotate = -180.0 0.0 -180.0,
+            scale = 0.74,
+        }
+        attachment world
+        {
+            offset = 0.011 0.16 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_R700T_Back
+    {
+        mesh = weapons/firearm/VRReload_R700T_Back,
+        texture = weapons/firearm/VRReload_R700T,
+        attachment bayonet
+        {
+            offset = 0.0 0.3179 0.0092,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment muzzle
+        {
+            offset = 0.0 0.5065 0.0331,
+            rotate = -90.0 0.0 180.0,
+        }
+        attachment bayonnet
+        {
+            offset = 0.0 0.351 0.016,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0309 0.0536,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.0353,
+        }
+        attachment scope2
+        {
+            offset = -0.0 0.0716 0.0539,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.1427 -0.0326,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.0841,
+        }
+        attachment reddot
+        {
+            offset = -0.001 0.1575 0.0347,
+            rotate = -180.0 0.0 -180.0,
+            scale = 0.74,
+        }
+        attachment world
+        {
+            offset = 0.011 0.16 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_M590Sawn
+    {
+        mesh = weapons/firearm/VRReload_M590Sawn,
+        texture = weapons/firearm/VRReload_M590,
+        attachment muzzle
+        {
+            offset = 0.0 0.3249 0.0267,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0434 0.0426,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.053 0.0498,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.154 -0.041,
+            rotate = 10.0 0.0 0.0,
+            scale = 1.13,
+        }
+        attachment world
+        {
+            offset = 0.0152 0.1 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_M590Sawn_Back1
+    {
+        mesh = weapons/firearm/VRReload_M590Sawn_Back1,
+        texture = weapons/firearm/VRReload_M590,
+        attachment muzzle
+        {
+            offset = 0.0 0.3249 0.0267,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0434 0.0426,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.053 0.0498,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.154 -0.041,
+            rotate = 10.0 0.0 0.0,
+            scale = 1.13,
+        }
+        attachment world
+        {
+            offset = 0.0152 0.1 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_M590Sawn_Back2
+    {
+        mesh = weapons/firearm/VRReload_M590Sawn_Back2,
+        texture = weapons/firearm/VRReload_M590,
+        attachment muzzle
+        {
+            offset = 0.0 0.3249 0.0267,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0434 0.0426,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.053 0.0498,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.154 -0.041,
+            rotate = 10.0 0.0 0.0,
+            scale = 1.13,
+        }
+        attachment world
+        {
+            offset = 0.0152 0.1 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_M590Sawn_Back
+    {
+        mesh = weapons/firearm/VRReload_M590Sawn_Back,
+        texture = weapons/firearm/VRReload_M590,
+        attachment muzzle
+        {
+            offset = 0.0 0.3249 0.0267,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0434 0.0426,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.053 0.0498,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment recoilpad
+        {
+            offset = 0.0 -0.154 -0.041,
+            rotate = 10.0 0.0 0.0,
+            scale = 1.13,
+        }
+        attachment world
+        {
+            offset = 0.0152 0.1 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_Mini14
+    {
+        mesh = weapons/firearm/VRReload_Mini14,
+        texture = weapons/firearm/VRReload_Mini14,
+        attachment muzzle
+        {
+            offset = 0.0 0.3822 0.0321,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.022 0.0374,
+            rotate = -180.0 0.0 180.0,
+            scale = 1.0,
+        }
+        attachment scope
+        {
+            offset = -0.0 0.0413 0.0549,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.0346 0.0573,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.2122 0.001,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment world
+        {
+            offset = 0.02 0.13 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_Mini14_NoMag
+    {
+        mesh = weapons/firearm/VRReload_Mini14_NoMag,
+        texture = weapons/firearm/VRReload_Mini14,
+        attachment muzzle
+        {
+            offset = 0.0 0.3822 0.0321,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.022 0.0374,
+            rotate = -180.0 0.0 180.0,
+            scale = 1.0,
+        }
+        attachment scope
+        {
+            offset = -0.0 0.0413 0.0549,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.0346 0.0573,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.2122 0.001,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment world
+        {
+            offset = 0.02 0.13 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_Mini14_Back
+    {
+        mesh = weapons/firearm/VRReload_Mini14_Back,
+        texture = weapons/firearm/VRReload_Mini14,
+        attachment muzzle
+        {
+            offset = 0.0 0.3822 0.0321,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.022 0.0374,
+            rotate = -180.0 0.0 180.0,
+            scale = 1.0,
+        }
+        attachment scope
+        {
+            offset = -0.0 0.0413 0.0549,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.0346 0.0573,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.2122 0.001,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment world
+        {
+            offset = 0.02 0.13 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_Mini14_Back_NoMag
+    {
+        mesh = weapons/firearm/VRReload_Mini14_Back_NoMag,
+        texture = weapons/firearm/VRReload_Mini14,
+        attachment muzzle
+        {
+            offset = 0.0 0.3822 0.0321,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.022 0.0374,
+            rotate = -180.0 0.0 180.0,
+            scale = 1.0,
+        }
+        attachment scope
+        {
+            offset = -0.0 0.0413 0.0549,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.0346 0.0573,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.2122 0.001,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment world
+        {
+            offset = 0.02 0.13 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_Mini14MagHand
+    {
+        mesh = weapons/firearm/VRReload_Mini14Mag,
+        texture = weapons/firearm/VRReload_Mini14,
+        attachment Bip01_Prop2
+        {
+            offset = -0.0338 0.0424 0.0,
+            rotate = 90.0008 1.1964 -90.0396,
+        }
+    }
+
+    model VRReload_JS3T
+    {
+        mesh = weapons/firearm/VRReload_JS3T,
+        texture = weapons/firearm/VRReload_JS3T,
+        attachment muzzle
+        {
+            offset = 0.0 0.3822 0.025,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.067 0.0339,
+            rotate = -180.0 0.0 180.0,
+            scale = 1.0,
+        }
+        attachment world
+        {
+            offset = 0.02 0.13 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_JS3T_Back1
+    {
+        mesh = weapons/firearm/VRReload_JS3T_Back1,
+        texture = weapons/firearm/VRReload_JS3T,
+        attachment muzzle
+        {
+            offset = 0.0 0.3822 0.025,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.067 0.0339,
+            rotate = -180.0 0.0 180.0,
+            scale = 1.0,
+        }
+        attachment world
+        {
+            offset = 0.02 0.13 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_JS3T_Back2
+    {
+        mesh = weapons/firearm/VRReload_JS3T_Back2,
+        texture = weapons/firearm/VRReload_JS3T,
+        attachment muzzle
+        {
+            offset = 0.0 0.3822 0.025,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.067 0.0339,
+            rotate = -180.0 0.0 180.0,
+            scale = 1.0,
+        }
+        attachment world
+        {
+            offset = 0.02 0.13 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_JS3T_Back
+    {
+        mesh = weapons/firearm/VRReload_JS3T_Back,
+        texture = weapons/firearm/VRReload_JS3T,
+        attachment muzzle
+        {
+            offset = 0.0 0.3822 0.025,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.067 0.0339,
+            rotate = -180.0 0.0 180.0,
+            scale = 1.0,
+        }
+        attachment world
+        {
+            offset = 0.02 0.13 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_Trapper
+    {
+        mesh = weapons/firearm/VRReload_Trapper,
+        texture = weapons/firearm/T_Carabine,
+        attachment muzzle
+        {
+            offset = 0.0 0.353 0.021,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.0469 0.029,
+            rotate = -180.0 0.0 180.0,
+            scale = 1.0,
+        }
+        attachment scope
+        {
+            offset = -0.0 0.0247 0.0441,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.0247 0.0441,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.2592 0.0047,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment world
+        {
+            offset = 0.02 0.13 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_Trapper_NoMag
+    {
+        mesh = weapons/firearm/VRReload_Trapper_NoMag,
+        texture = weapons/firearm/T_Carabine,
+        attachment muzzle
+        {
+            offset = 0.0 0.353 0.021,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.0469 0.029,
+            rotate = -180.0 0.0 180.0,
+            scale = 1.0,
+        }
+        attachment scope
+        {
+            offset = -0.0 0.0247 0.0441,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.0247 0.0441,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.2592 0.0047,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment world
+        {
+            offset = 0.02 0.13 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_Trapper_Back1
+    {
+        mesh = weapons/firearm/VRReload_Trapper_Back1,
+        texture = weapons/firearm/T_Carabine,
+        attachment muzzle
+        {
+            offset = 0.0 0.353 0.021,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.0469 0.029,
+            rotate = -180.0 0.0 180.0,
+            scale = 1.0,
+        }
+        attachment scope
+        {
+            offset = -0.0 0.0247 0.0441,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.0247 0.0441,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.2592 0.0047,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment world
+        {
+            offset = 0.02 0.13 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_Trapper_Back1_NoMag
+    {
+        mesh = weapons/firearm/VRReload_Trapper_Back1_NoMag,
+        texture = weapons/firearm/T_Carabine,
+        attachment muzzle
+        {
+            offset = 0.0 0.353 0.021,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.0469 0.029,
+            rotate = -180.0 0.0 180.0,
+            scale = 1.0,
+        }
+        attachment scope
+        {
+            offset = -0.0 0.0247 0.0441,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.0247 0.0441,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.2592 0.0047,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment world
+        {
+            offset = 0.02 0.13 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_Trapper_Back2
+    {
+        mesh = weapons/firearm/VRReload_Trapper_Back2,
+        texture = weapons/firearm/T_Carabine,
+        attachment muzzle
+        {
+            offset = 0.0 0.353 0.021,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.0469 0.029,
+            rotate = -180.0 0.0 180.0,
+            scale = 1.0,
+        }
+        attachment scope
+        {
+            offset = -0.0 0.0247 0.0441,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.0247 0.0441,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.2592 0.0047,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment world
+        {
+            offset = 0.02 0.13 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_Trapper_Back2_NoMag
+    {
+        mesh = weapons/firearm/VRReload_Trapper_Back2_NoMag,
+        texture = weapons/firearm/T_Carabine,
+        attachment muzzle
+        {
+            offset = 0.0 0.353 0.021,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.0469 0.029,
+            rotate = -180.0 0.0 180.0,
+            scale = 1.0,
+        }
+        attachment scope
+        {
+            offset = -0.0 0.0247 0.0441,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.0247 0.0441,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.2592 0.0047,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment world
+        {
+            offset = 0.02 0.13 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_Trapper_Back
+    {
+        mesh = weapons/firearm/VRReload_Trapper_Back,
+        texture = weapons/firearm/T_Carabine,
+        attachment muzzle
+        {
+            offset = 0.0 0.353 0.021,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.0469 0.029,
+            rotate = -180.0 0.0 180.0,
+            scale = 1.0,
+        }
+        attachment scope
+        {
+            offset = -0.0 0.0247 0.0441,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.0247 0.0441,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.2592 0.0047,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment world
+        {
+            offset = 0.02 0.13 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_Trapper_Back_NoMag
+    {
+        mesh = weapons/firearm/VRReload_Trapper_Back_NoMag,
+        texture = weapons/firearm/T_Carabine,
+        attachment muzzle
+        {
+            offset = 0.0 0.353 0.021,
+            rotate = -90.0 0.0 -180.0,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.0469 0.029,
+            rotate = -180.0 0.0 180.0,
+            scale = 1.0,
+        }
+        attachment scope
+        {
+            offset = -0.0 0.0247 0.0441,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment scope2
+        {
+            offset = 0.0 0.0247 0.0441,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment laser
+        {
+            offset = 0.0 0.2592 0.0047,
+            rotate = 180.0 0.0 180.0,
+        }
+        attachment world
+        {
+            offset = 0.02 0.13 0.0,
+            rotate = 180.0 0.0 180.0,
+        }
+    }
+
+    model VRReload_Round9mm
+    {
+        mesh = WorldItems/VRReload_Round9mm,
+        texture = WorldItems/BulletRound,
+        attachment Bip01_Prop2
+        {
+            offset = -0.0338 0.0424 0.0,
+            rotate = 90.0008 1.1964 -90.0396,
+        }
+    }
+
+    model VRReload_Round45
+    {
+        mesh = WorldItems/VRReload_Round45,
+        texture = WorldItems/BulletRound,
+        attachment Bip01_Prop2
+        {
+            offset = -0.0338 0.0424 0.0,
+            rotate = 90.0008 1.1964 -90.0396,
+        }
+    }
+
+    model VRReload_Round38
+    {
+        mesh = WorldItems/VRReload_Round38,
+        texture = WorldItems/BulletRound,
+        attachment Bip01_Prop2
+        {
+            offset = -0.0338 0.0424 0.0,
+            rotate = 90.0008 1.1964 -90.0396,
+        }
+    }
+
+    model VRReload_Round357
+    {
+        mesh = WorldItems/VRReload_Round357,
+        texture = WorldItems/BulletRound,
+        attachment Bip01_Prop2
+        {
+            offset = -0.0338 0.0424 0.0,
+            rotate = 90.0008 1.1964 -90.0396,
+        }
+    }
+
+    model VRReload_Round44
+    {
+        mesh = WorldItems/VRReload_Round44,
+        texture = WorldItems/BulletRound,
+        attachment Bip01_Prop2
+        {
+            offset = -0.0338 0.0424 0.0,
+            rotate = 90.0008 1.1964 -90.0396,
+        }
+    }
+
+    model VRReload_Round308
+    {
+        mesh = WorldItems/VRReload_Round308,
+        texture = WorldItems/BulletRound,
+        attachment Bip01_Prop2
+        {
+            offset = -0.0338 0.0424 0.0,
+            rotate = 90.0008 1.1964 -90.0396,
+        }
+    }
+
+    model VRReload_Round3030
+    {
+        mesh = WorldItems/VRReload_Round3030,
+        texture = WorldItems/BulletRound,
+        attachment Bip01_Prop2
+        {
+            offset = -0.0338 0.0424 0.0,
+            rotate = 90.0008 1.1964 -90.0396,
+        }
+    }
+
+    model VRReload_Round556
+    {
+        mesh = WorldItems/VRReload_Round556,
+        texture = WorldItems/BulletRound,
+        attachment Bip01_Prop2
+        {
+            offset = -0.0338 0.0424 0.0,
+            rotate = 90.0008 1.1964 -90.0396,
+        }
+    }
+
+    /* ==== end generated ==== */
+}

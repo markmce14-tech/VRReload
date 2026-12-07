@@ -1,0 +1,11 @@
+name=VR Reload
+id=VRReload
+author=Bort
+description=Physical VR reloading for PZVR: pull magazines from your belt, rack slides and charging handles, work pumps, bolts and levers, load shells and rounds by hand. Articulated gun models for every vanilla firearm.
+poster=poster.png
+modversion=1.0.1
+versionMin=42.22
+require=\ZombieBuddy,\Viewpoint,\PZVR
+javaJarFile=media/java/VRReload.jar
+javaPkgName=local.vrreload
+ZBVersionMin=2.3.4
