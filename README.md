@@ -7,4 +7,6 @@ Project Zomboid (Build 42) mod: manual firearm reloading in VR (requires PZVR). 
 - `src/` – Java sources.
 - `HANDOFF.md` – developer notes.
 
-Third-party 3D models are CC BY 4.0: see `credits.txt` for authors and changes.
+## License
+
+Code (Lua, Python, Java) is MIT: see `LICENSE`. Third-party 3D models are CC BY 4.0: see `credits.txt` for authors and changes. Assets derived from Project Zomboid's own models belong to The Indie Stone and are not covered.
