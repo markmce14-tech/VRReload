@@ -32,6 +32,10 @@ MODELS = (
        ('VRReload_Snub_Open', 'VRReload_Snub_Open', 'VRReload_Snub', 'Revolver_Short', None),
        ('VRReload_HuntingRifle', 'VRReload_HuntingRifle', 'VRReload_HuntingRifle', 'HuntingRifle', None),
        ('VRReload_M24', 'VRReload_M24', 'VRReload_M24', 'MSR7T_Rifle', None)]
+    # revolvers, cylinder swung out with 1..6 rounds in it (build.py static_gun rounds=)
+    + [(m + '_Open%d' % n, m + '_Open%d' % n, m, src, None)
+       for m, src in (('VRReload_Python', 'Revolver'), ('VRReload_SW629', 'Revolver_Long'), ('VRReload_Snub', 'Revolver_Short'))
+       for n in range(1, 7)]
     # bolt open: _Back1 handle lifted, _Back2 + half travel, _Back full travel
     + [(m + s, m + s, m, src, None) for m, src in (('VRReload_HuntingRifle', 'HuntingRifle'), ('VRReload_M24', 'MSR7T_Rifle'))
        for s in ('_Back1', '_Back2', '_Back')]

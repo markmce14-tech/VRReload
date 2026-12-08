@@ -600,7 +600,7 @@ def gun_rot_part(p,R,sc,t,pivot,deg):
     g=p.pos@R.T*sc+t; g=(g-pivot)@M.T+pivot
     return Part(((g-t)/sc)@R,((p.nrm@R.T)@M.T)@R,p.uv,p.idx,p.region)
 
-def swing_out(parts_fixed,parts_cyl,R,sc,t,deg=85):
+def swing_out(parts_fixed,parts_cyl,R,sc,t,deg=85,extra=()):
     """revolver cylinder + crane swung out to the gun's real LEFT about a crane pivot parallel to the bore,
     placed below the cylinder axis (pistols: down = +z) and slightly to the left.
     Pistol meshes: real left = -x. Evidence: the 1911's slide stop / thumb safety stick out on -x, and the
@@ -623,10 +623,74 @@ def swing_out(parts_fixed,parts_cyl,R,sc,t,deg=85):
     if len(band): dx=min(0.0,band[:,0].min()-0.0015-r-(qlo[0]+qhi[0])/2)
     if dx:
         sh=np.array([dx,0,0]); sw=[Part(((x.pos@R.T*sc+t+sh-t)/sc)@R,x.nrm,x.uv,x.idx,x.region) for x in sw]
-    print('  cylinder r %.4f swing %d deg, slid out %.4f'%(r,best[1],dx))
-    return [(x,None) for x in parts_fixed]+[(x,None) for x in sw]
+    # extra: parts that ride in the cylinder (loaded rounds), moved the same way
+    ex=[gun_rot_part(x,R,sc,t,pivot,best[1]) for x in extra]
+    if dx: ex=[Part(((x.pos@R.T*sc+t+sh-t)/sc)@R,x.nrm,x.uv,x.idx,x.region) for x in ex]
+    print('  cylinder r %.4f swing %d deg, slid out %.4f, %d round part(s)'%(r,best[1],dx,len(ex)))
+    return [(x,None) for x in parts_fixed]+[(x,None) for x in sw]+[(x,None) for x in ex]
 
-def static_gun(label,name,model,template,tex,texsize,exclude=(),pick=0,muzzle_z=None,textured=True,keep=None,tilt_axis=None,masks=None,R=None,mirrored=False,cylinder=None):
+def cylinder_frame(parts_cyl,R,sc,t):
+    """gun-frame cylinder: axis centre (x, z), outer radius, rear face y, body length (ejector rod excluded)"""
+    p,_=stack(parts_cyl); g=p@R.T*sc+t
+    lo,hi=g.min(0),g.max(0); C=(lo+hi)/2; r=(hi[0]-lo[0])/2
+    rad=np.hypot(g[:,0]-C[0],g[:,2]-C[2]); body=g[rad>0.8*r]
+    return C,r,body[:,1].min(),body[:,1].max()-body[:,1].min()
+
+def find_chambers(parts_cyl,R,sc,t,res=240):
+    """chamber centres (gun-frame x, z) and hole radius, from the holes in the cylinder's rear face.
+    Order: from the top chamber (pistols: up = -z) round the cylinder."""
+    from PIL import ImageDraw
+    C,r,y0,L=cylinder_frame(parts_cyl,R,sc,t)
+    img=Image.new('L',(res,res),0); dr=ImageDraw.Draw(img)
+    px=lambda q: ((q[...,0]-C[0])/(2.2*r)*res+res/2,(q[...,2]-C[2])/(2.2*r)*res+res/2)
+    for prt in parts_cyl:
+        g=prt.pos@R.T*sc+t
+        for tri in prt.idx:
+            q=g[tri]
+            if q[:,1].max()>y0+0.12*L: continue
+            X,Z=px(q); dr.polygon(list(zip(X,Z)),fill=255)
+    a=np.asarray(img)>0; seen=a.copy(); holes=[]
+    def blob(y,x):   # 4-connected empty pixels from (y, x)
+        st=[(y,x)]; seen[y,x]=True; out=[]
+        while st:
+            y,x=st.pop(); out.append((y,x))
+            for yy,xx in ((y+1,x),(y-1,x),(y,x+1),(y,x-1)):
+                if 0<=yy<res and 0<=xx<res and not seen[yy,xx]: seen[yy,xx]=True; st.append((yy,xx))
+        return np.array(out)
+    blob(0,0)   # outside
+    for yy,xx in zip(*np.nonzero(~a)):
+        if seen[yy,xx]: continue
+        b=blob(yy,xx)
+        if len(b)<20: continue
+        cx=(b[:,1].mean()-res/2)/res*2.2*r+C[0]; cz=(b[:,0].mean()-res/2)/res*2.2*r+C[2]
+        holes.append((len(b),cx,cz,np.sqrt(len(b)/np.pi)/res*2.2*r))
+    holes=sorted(holes,reverse=True)
+    print('  rear-face holes (px, r):',[(h[0],round(h[3],4)) for h in holes[:9]])
+    ch=[h for h in holes if np.hypot(h[1]-C[0],h[2]-C[2])>0.25*r][:6]
+    ch=sorted(ch,key=lambda h:(np.arctan2(h[1]-C[0],-(h[2]-C[2])))%(2*np.pi))
+    hr=float(np.median([h[3] for h in ch])) if ch else 0
+    return [(h[1],h[2]) for h in ch],hr,C,r,y0,L
+
+def round_parts(round_model,chambers,hole_r,y0,L,R,sc,t,region):
+    """one Part per chamber: VR Reload's loose-round mesh (axis = y, tip at +y) scaled to the chamber,
+    case head at the rear face of the cylinder"""
+    import render
+    v,F,uv,_=render.read_x_full(OUT+'models_X/WorldItems/%s.x'%round_model)
+    c=(v.min(0)+v.max(0))/2; v=v-c
+    k=0.97*hole_r/max(np.abs(v[:,0]).max(),np.abs(v[:,2]).max())
+    v=v*np.array([k,0.9*L/np.ptp(v[:,1]),k])   # fat enough for the chamber, 90% of the cylinder long
+    a,b,cc=v[F[:,0]],v[F[:,1]],v[F[:,2]]; fn=np.cross(b-a,cc-a)
+    n=np.zeros_like(v)
+    for j in range(3): np.add.at(n,F[:,j],fn)
+    n/=np.maximum(np.linalg.norm(n,axis=1),1e-12)[:,None]
+    out=[]
+    for x,z in chambers:
+        g=v+np.array([x,y0-0.0004-v[:,1].min(),z])
+        out.append(Part(((g-t)/sc)@R,n@R,uv,F,region))
+    print('  rounds: %s scale %.3f length %.4f in a %.4f cylinder'%(round_model,k,np.ptp(v[:,1]),L))
+    return out
+
+def static_gun(label,name,model,template,tex,texsize,exclude=(),pick=0,muzzle_z=None,textured=True,keep=None,tilt_axis=None,masks=None,R=None,mirrored=False,cylinder=None,rounds=None):
     """one-piece replacement. textured: single baseColor texture (first image) for every material,
     else flat colour tiles from the material colours. cylinder: {item name: tri mask or True} of revolver
     cylinder/crane triangles -> also emits <model>_Open with them swung out."""
@@ -636,9 +700,12 @@ def static_gun(label,name,model,template,tex,texsize,exclude=(),pick=0,muzzle_z=
     items=[(k,p) for k,p in pr.items() if k not in exclude and (keep is None or keep(k,p))]
     if textured:
         img=g.d['images'][g.d['textures'][g.d['materials'][items[0][1]['mat']]['pbrMetallicRoughness']['baseColorTexture']['index']]['source']]['uri']
-        parts=[P_(p,mask=(masks or {}).get(k)) for k,p in items]
+        # rounds (a loose-round model name): the gun texture gives up its bottom 1/16 to the round texture
+        GR=(0,0,1,15/16) if isinstance(rounds,str) else (0,0,1,1)
+        parts=[P_(p,GR,mask=(masks or {}).get(k)) for k,p in items]
         mk=lambda p,region,m: P_(p,region,m)
-        srcs=[(U+'Guns/%s/'%name+img,(0,0,1,1))]
+        srcs=[(U+'Guns/%s/'%name+img,GR)]
+        if isinstance(rounds,str): srcs.append((W_TEX+'BulletRound.png',ROUND_REGION))
     else:
         mats=sorted({p['mat'] for k,p in items}); n=int(np.ceil(np.sqrt(len(mats))))
         for i,mi in enumerate(mats): tiles[mi]=((i%n)/n,(i//n)/n,1/n,1/n)
@@ -651,22 +718,48 @@ def static_gun(label,name,model,template,tex,texsize,exclude=(),pick=0,muzzle_z=
             if p['mat'] not in seen: seen.add(p['mat']); srcs.append((mat_color(g,p),tiles[p['mat']]))
     ncyl=0
     if cylinder:  # re-split: fixed parts first, cylinder parts appended at the end
-        fx=[];cy=[]
+        fx=[];cy=[];cyk=[]
         for (k,p),part in zip(items,parts):
             m=cylinder.get(k)
             if m is None: fx.append(part); continue
             m=np.ones(len(p['idx']),bool) if m is True else m
             if (~m).any(): fx.append(Part(part.pos,part.nrm,part.uv,p['idx'][~m],part.region))
-            cy.append(Part(part.pos,part.nrm,part.uv,p['idx'][m],part.region))
+            cy.append(Part(part.pos,part.nrm,part.uv,p['idx'][m],part.region)); cyk.append(k)
         parts=fx+cy; ncyl=len(cy)
     if tilt_axis is not None:
         parts=tilt_parts(parts,tilt_axis,best_tilt(parts,template,tilt_axis))
     R,sc,t=fit_to(parts,template,pick) if R is None else fit_fixed(parts,template,R)
     if mirrored: R,t=mirror(R,t)
     if muzzle_z is not None: t=snap_muzzle(parts,R,sc,t,muzzle_z)
-    emit(model,template,[(x,None) for x in parts],R,sc,t,tex)
+    if not ncyl: emit(model,template,[(x,None) for x in parts],R,sc,t,tex)
     if ncyl:
-        emit(model+'_Open',template,swing_out(parts[:-ncyl],parts[-ncyl:],R,sc,t),R,sc,t,tex)
+        fixed,cyl=parts[:-ncyl],parts[-ncyl:]
+        rp=[]
+        if isinstance(rounds,str):
+            ch,hr,C,r,y0,L=find_chambers(cyl,R,sc,t)
+            print('  %d chambers, hole r %.4f, cylinder r %.4f'%(len(ch),hr,r))
+            rp=round_parts(rounds,ch,hr,y0,L,R,sc,t,ROUND_REGION)
+        elif rounds:   # keys of the model's own chambered rounds: split out of the cylinder, one Part per chamber
+            own=[x for x,k in zip(cyl,cyk) if k in rounds]; cyl=[x for x,k in zip(cyl,cyk) if k not in rounds]
+            parts=fixed+cyl; ncyl=len(cyl)
+            C,r,y0,L=cylinder_frame(cyl,R,sc,t)
+            pieces=[]
+            for x in own:
+                lab=weld_components(x.pos,x.idx)
+                for c in np.unique(lab):
+                    g=x.pos[np.unique(x.idx[lab==c])]@R.T*sc+t; m=g.mean(0)
+                    pieces.append((np.degrees(np.arctan2(m[0]-C[0],-(m[2]-C[2])))%360,x.sub(lab==c)))
+            pieces.sort(key=lambda a:a[0]); rp=[]; last=None
+            for ang,x in pieces:   # same chamber: within 20 degrees of the previous piece
+                if last is None or ang-last>20: rp.append([])
+                rp[-1].append(x); last=ang
+            if len(rp)>1 and pieces[0][0]+360-pieces[-1][0]<20: rp[0]=rp.pop()+rp[0]
+            print('  own rounds: %d chambers, %s pieces'%(len(rp),[len(g) for g in rp]))
+        emit(model,template,[(x,None) for x in fixed+cyl],R,sc,t,tex)
+        emit(model+'_Open',template,swing_out(fixed,cyl,R,sc,t),R,sc,t,tex)
+        for n in range(1,len(rp)+1):
+            ex=[q for g in rp[:n] for q in (g if isinstance(g,list) else [g])]
+            emit(model+'_Open%d'%n,template,swing_out(fixed,cyl,R,sc,t,extra=ex),R,sc,t,tex)
     texture(srcs,TEXOUT(tex),texsize)
     return parts,R,sc,t
 
@@ -783,7 +876,7 @@ def build_python():
         if (n,round(lo[0],2)) in ((444,0.4),(108,-0.29)): cyl|=cc==c
     print('  cylinder tris',cyl.sum())
     static_gun('Colt Python',name,'VRReload_Python','M625_Revolver.x','VRReload_Python',(1024,1024),
-               cylinder={'studio_python.smd_ts_python_skin_0':cyl})
+               cylinder={'studio_python.smd_ts_python_skin_0':cyl},rounds='VRReload_Round357')
 
 @gun('sw629')
 def build_sw629():
@@ -797,12 +890,13 @@ def build_sw629():
     cyl={'Object_11':True,'Object_4':True,'Object_5':True,'Object_6':True,'Object_7':True,
          'Object_8':compmask('Object_8',104),'Object_9':compmask('Object_9',52)}
     static_gun('S&W 629',name,'VRReload_SW629','Magnum_Revolver.x','VRReload_SW629',(64,64),
-               exclude=('Object_17','Object_18','Object_19','Object_20','Object_21'),textured=False,cylinder=cyl)
+               exclude=('Object_17','Object_18','Object_19','Object_20','Object_21'),textured=False,cylinder=cyl,
+               rounds=('Object_4','Object_5','Object_6','Object_7'))   # its own chambered rounds: one per _Open<n>
 
 @gun('snub')
 def build_snub():
     static_gun('.38 snub','38_snub_nose_revolver','VRReload_Snub','M36_Revolver.x','VRReload_Snub',(1024,1024),tilt_axis=0,
-               cylinder={'Revolver12_low_M_PROPS3_0':True,'Revolver16_low_M_PROPS3_0':True})  # cylinder + ejector rod
+               cylinder={'Revolver12_low_M_PROPS3_0':True,'Revolver16_low_M_PROPS3_0':True},rounds='VRReload_Round38')  # cylinder + ejector rod
 
 
 @gun('hunting_old')   # Charlie Tinley hunting rifle, superseded 2026-12-06 by the Remington 700
@@ -972,6 +1066,8 @@ def build_trapper():
 
 # ---------------- single loose rounds for the hand (vanilla floor models show 3 bullets) ----------------
 W_='C:/Program Files (x86)/Steam/steamapps/common/ProjectZomboid/media/models_X/WorldItems/'
+W_TEX='C:/Program Files (x86)/Steam/steamapps/common/ProjectZomboid/media/textures/WorldItems/'
+ROUND_REGION=(0,15/16,1/16,1/16)
 # model: (vanilla FBX to take one bullet from, overall length m, case/rim diameter m)
 ROUNDS={
     'VRReload_Round9mm': ('9mmRounds', 0.0297, 0.0099),

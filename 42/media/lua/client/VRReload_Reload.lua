@@ -591,12 +591,15 @@ local function ejectMagToHand(p, gun)
     log('mag out %s mag=%d', gun:getFullType(), mag:getCurrentAmmoCount())
 end
 
+local refreshOpenModel -- set below setOpen: open model showing the rounds now in the cylinder
+
 local function loadRound(p, gun, round)
     gun:setCurrentAmmoCount(gun:getCurrentAmmoCount() + 1)
     S.held = nil
     setOffItem(p, gun, nil)
     p:getInventory():Remove(round)
     sync(p, gun)
+    refreshOpenModel(p, gun)
     sound(p, gun:getInsertAmmoSound())
     log('round in %s ammo=%d/%d', gun:getFullType(), gun:getCurrentAmmoCount(), gun:getMaxAmmo())
 end
@@ -618,6 +621,23 @@ local function isOpen(gun)
     return gun:getModData().VRReloadOpen == true
 end
 
+-- Open model: <open>, or <open><n> with n rounds showing in the swung-out cylinder when that model exists
+-- (revolvers: build.py makes _Open1.._Open6). The game counts rounds, not chambers: they fill from chamber 1.
+local function openModelFor(gun)
+    local m = OPEN_MODEL [gun:getFullType()]
+    if C.openModel [gun:getFullType()] ~= nil then
+        m = C.openModel [gun:getFullType()] or nil
+    end
+    if not (m and modelExists(m)) then
+        return nil
+    end
+    local n = math.min(gun:getCurrentAmmoCount(), 6)
+    if n > 0 and modelExists(m .. n) then
+        return m .. n
+    end
+    return m
+end
+
 local function setOpen(p, gun, open)
     local md = gun:getModData()
     if open == (md.VRReloadOpen == true) then
@@ -628,11 +648,8 @@ local function setOpen(p, gun, open)
         md.VRReloadWasJammed = gun:isJammed()
         md.VRReloadSprite = gun:getWeaponSprite()
         gun:setJammed(true)
-        local m = OPEN_MODEL [gun:getFullType()]
-        if C.openModel [gun:getFullType()] ~= nil then
-            m = C.openModel [gun:getFullType()] or nil
-        end
-        if m and modelExists(m) then
+        local m = openModelFor(gun)
+        if m then
             applySprite(gun, m)
         end
         sound(p, gun:getEjectAmmoStartSound() or gun:getEjectAmmoSound())
@@ -652,6 +669,20 @@ local function setOpen(p, gun, open)
         p:resetEquippedHandsModels()
     end)
     log('%s %s', open and 'open' or 'close', gun:getFullType())
+end
+
+refreshOpenModel = function (p, gun)
+    if not isOpen(gun) then
+        return
+    end
+    local m = openModelFor(gun)
+    if m and m ~= gun:getWeaponSprite() then
+        applySprite(gun, m)
+        sync(p, gun)
+        pcall(function ()
+            p:resetEquippedHandsModels()
+        end)
+    end
 end
 
 -- Magazine rifles: vanilla always draws the mag (it is baked into the mesh) but ships NoMag

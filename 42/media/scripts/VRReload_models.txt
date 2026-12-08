@@ -1728,6 +1728,558 @@ module Base
         }
     }
 
+    model VRReload_Python_Open1
+    {
+        mesh = weapons/firearm/VRReload_Python_Open1,
+        texture = weapons/firearm/VRReload_Python,
+        attachment muzzle
+        {
+            offset = 0.0 0.1444 -0.0297,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0573 -0.0502,
+            rotate = -180.0 0.0 -180.0,
+            scale = 0.845,
+        }
+        attachment reddot
+        {
+            offset = 0.0006 0.067 -0.0386,
+            rotate = 1.0 1.0 1.0,
+            scale = 0.5363,
+        }
+        attachment world
+        {
+            offset = -0.0136 0.069 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0542 0.0363 0.0009,
+            rotate = 90.0038 0.2177 -90.9911,
+        }
+    }
+
+    model VRReload_Python_Open2
+    {
+        mesh = weapons/firearm/VRReload_Python_Open2,
+        texture = weapons/firearm/VRReload_Python,
+        attachment muzzle
+        {
+            offset = 0.0 0.1444 -0.0297,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0573 -0.0502,
+            rotate = -180.0 0.0 -180.0,
+            scale = 0.845,
+        }
+        attachment reddot
+        {
+            offset = 0.0006 0.067 -0.0386,
+            rotate = 1.0 1.0 1.0,
+            scale = 0.5363,
+        }
+        attachment world
+        {
+            offset = -0.0136 0.069 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0542 0.0363 0.0009,
+            rotate = 90.0038 0.2177 -90.9911,
+        }
+    }
+
+    model VRReload_Python_Open3
+    {
+        mesh = weapons/firearm/VRReload_Python_Open3,
+        texture = weapons/firearm/VRReload_Python,
+        attachment muzzle
+        {
+            offset = 0.0 0.1444 -0.0297,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0573 -0.0502,
+            rotate = -180.0 0.0 -180.0,
+            scale = 0.845,
+        }
+        attachment reddot
+        {
+            offset = 0.0006 0.067 -0.0386,
+            rotate = 1.0 1.0 1.0,
+            scale = 0.5363,
+        }
+        attachment world
+        {
+            offset = -0.0136 0.069 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0542 0.0363 0.0009,
+            rotate = 90.0038 0.2177 -90.9911,
+        }
+    }
+
+    model VRReload_Python_Open4
+    {
+        mesh = weapons/firearm/VRReload_Python_Open4,
+        texture = weapons/firearm/VRReload_Python,
+        attachment muzzle
+        {
+            offset = 0.0 0.1444 -0.0297,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0573 -0.0502,
+            rotate = -180.0 0.0 -180.0,
+            scale = 0.845,
+        }
+        attachment reddot
+        {
+            offset = 0.0006 0.067 -0.0386,
+            rotate = 1.0 1.0 1.0,
+            scale = 0.5363,
+        }
+        attachment world
+        {
+            offset = -0.0136 0.069 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0542 0.0363 0.0009,
+            rotate = 90.0038 0.2177 -90.9911,
+        }
+    }
+
+    model VRReload_Python_Open5
+    {
+        mesh = weapons/firearm/VRReload_Python_Open5,
+        texture = weapons/firearm/VRReload_Python,
+        attachment muzzle
+        {
+            offset = 0.0 0.1444 -0.0297,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0573 -0.0502,
+            rotate = -180.0 0.0 -180.0,
+            scale = 0.845,
+        }
+        attachment reddot
+        {
+            offset = 0.0006 0.067 -0.0386,
+            rotate = 1.0 1.0 1.0,
+            scale = 0.5363,
+        }
+        attachment world
+        {
+            offset = -0.0136 0.069 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0542 0.0363 0.0009,
+            rotate = 90.0038 0.2177 -90.9911,
+        }
+    }
+
+    model VRReload_Python_Open6
+    {
+        mesh = weapons/firearm/VRReload_Python_Open6,
+        texture = weapons/firearm/VRReload_Python,
+        attachment muzzle
+        {
+            offset = 0.0 0.1444 -0.0297,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0573 -0.0502,
+            rotate = -180.0 0.0 -180.0,
+            scale = 0.845,
+        }
+        attachment reddot
+        {
+            offset = 0.0006 0.067 -0.0386,
+            rotate = 1.0 1.0 1.0,
+            scale = 0.5363,
+        }
+        attachment world
+        {
+            offset = -0.0136 0.069 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0542 0.0363 0.0009,
+            rotate = 90.0038 0.2177 -90.9911,
+        }
+    }
+
+    model VRReload_SW629_Open1
+    {
+        mesh = weapons/firearm/VRReload_SW629_Open1,
+        texture = weapons/firearm/VRReload_SW629,
+        attachment muzzle
+        {
+            offset = 0.0 0.1734 -0.0271,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0575 -0.0433,
+            rotate = 0.0 180.0 0.0,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.0515 -0.0308,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.0,
+        }
+        attachment world
+        {
+            offset = -0.0128 0.081 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0542 0.0363 0.0009,
+            rotate = 90.0038 0.2177 -90.9911,
+        }
+    }
+
+    model VRReload_SW629_Open2
+    {
+        mesh = weapons/firearm/VRReload_SW629_Open2,
+        texture = weapons/firearm/VRReload_SW629,
+        attachment muzzle
+        {
+            offset = 0.0 0.1734 -0.0271,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0575 -0.0433,
+            rotate = 0.0 180.0 0.0,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.0515 -0.0308,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.0,
+        }
+        attachment world
+        {
+            offset = -0.0128 0.081 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0542 0.0363 0.0009,
+            rotate = 90.0038 0.2177 -90.9911,
+        }
+    }
+
+    model VRReload_SW629_Open3
+    {
+        mesh = weapons/firearm/VRReload_SW629_Open3,
+        texture = weapons/firearm/VRReload_SW629,
+        attachment muzzle
+        {
+            offset = 0.0 0.1734 -0.0271,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0575 -0.0433,
+            rotate = 0.0 180.0 0.0,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.0515 -0.0308,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.0,
+        }
+        attachment world
+        {
+            offset = -0.0128 0.081 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0542 0.0363 0.0009,
+            rotate = 90.0038 0.2177 -90.9911,
+        }
+    }
+
+    model VRReload_SW629_Open4
+    {
+        mesh = weapons/firearm/VRReload_SW629_Open4,
+        texture = weapons/firearm/VRReload_SW629,
+        attachment muzzle
+        {
+            offset = 0.0 0.1734 -0.0271,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0575 -0.0433,
+            rotate = 0.0 180.0 0.0,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.0515 -0.0308,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.0,
+        }
+        attachment world
+        {
+            offset = -0.0128 0.081 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0542 0.0363 0.0009,
+            rotate = 90.0038 0.2177 -90.9911,
+        }
+    }
+
+    model VRReload_SW629_Open5
+    {
+        mesh = weapons/firearm/VRReload_SW629_Open5,
+        texture = weapons/firearm/VRReload_SW629,
+        attachment muzzle
+        {
+            offset = 0.0 0.1734 -0.0271,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0575 -0.0433,
+            rotate = 0.0 180.0 0.0,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.0515 -0.0308,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.0,
+        }
+        attachment world
+        {
+            offset = -0.0128 0.081 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0542 0.0363 0.0009,
+            rotate = 90.0038 0.2177 -90.9911,
+        }
+    }
+
+    model VRReload_SW629_Open6
+    {
+        mesh = weapons/firearm/VRReload_SW629_Open6,
+        texture = weapons/firearm/VRReload_SW629,
+        attachment muzzle
+        {
+            offset = 0.0 0.1734 -0.0271,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0575 -0.0433,
+            rotate = 0.0 180.0 0.0,
+        }
+        attachment reddot
+        {
+            offset = 0.0 0.0515 -0.0308,
+            rotate = 0.0 0.0 0.0,
+            scale = 1.0,
+        }
+        attachment world
+        {
+            offset = -0.0128 0.081 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0542 0.0363 0.0009,
+            rotate = 90.0038 0.2177 -90.9911,
+        }
+    }
+
+    model VRReload_Snub_Open1
+    {
+        mesh = weapons/firearm/VRReload_Snub_Open1,
+        texture = weapons/firearm/VRReload_Snub,
+        attachment muzzle
+        {
+            offset = 0.0 0.1129 -0.0271,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0464 -0.0452,
+            rotate = 180.0 -0.2502 180.0,
+            scale = 0.89,
+        }
+        attachment world
+        {
+            offset = -0.0119 0.058 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0542 0.0363 0.0009,
+            rotate = 90.0038 0.2177 -90.9911,
+        }
+    }
+
+    model VRReload_Snub_Open2
+    {
+        mesh = weapons/firearm/VRReload_Snub_Open2,
+        texture = weapons/firearm/VRReload_Snub,
+        attachment muzzle
+        {
+            offset = 0.0 0.1129 -0.0271,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0464 -0.0452,
+            rotate = 180.0 -0.2502 180.0,
+            scale = 0.89,
+        }
+        attachment world
+        {
+            offset = -0.0119 0.058 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0542 0.0363 0.0009,
+            rotate = 90.0038 0.2177 -90.9911,
+        }
+    }
+
+    model VRReload_Snub_Open3
+    {
+        mesh = weapons/firearm/VRReload_Snub_Open3,
+        texture = weapons/firearm/VRReload_Snub,
+        attachment muzzle
+        {
+            offset = 0.0 0.1129 -0.0271,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0464 -0.0452,
+            rotate = 180.0 -0.2502 180.0,
+            scale = 0.89,
+        }
+        attachment world
+        {
+            offset = -0.0119 0.058 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0542 0.0363 0.0009,
+            rotate = 90.0038 0.2177 -90.9911,
+        }
+    }
+
+    model VRReload_Snub_Open4
+    {
+        mesh = weapons/firearm/VRReload_Snub_Open4,
+        texture = weapons/firearm/VRReload_Snub,
+        attachment muzzle
+        {
+            offset = 0.0 0.1129 -0.0271,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0464 -0.0452,
+            rotate = 180.0 -0.2502 180.0,
+            scale = 0.89,
+        }
+        attachment world
+        {
+            offset = -0.0119 0.058 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0542 0.0363 0.0009,
+            rotate = 90.0038 0.2177 -90.9911,
+        }
+    }
+
+    model VRReload_Snub_Open5
+    {
+        mesh = weapons/firearm/VRReload_Snub_Open5,
+        texture = weapons/firearm/VRReload_Snub,
+        attachment muzzle
+        {
+            offset = 0.0 0.1129 -0.0271,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0464 -0.0452,
+            rotate = 180.0 -0.2502 180.0,
+            scale = 0.89,
+        }
+        attachment world
+        {
+            offset = -0.0119 0.058 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0542 0.0363 0.0009,
+            rotate = 90.0038 0.2177 -90.9911,
+        }
+    }
+
+    model VRReload_Snub_Open6
+    {
+        mesh = weapons/firearm/VRReload_Snub_Open6,
+        texture = weapons/firearm/VRReload_Snub,
+        attachment muzzle
+        {
+            offset = 0.0 0.1129 -0.0271,
+            rotate = -90.0 0.0 0.0,
+        }
+        attachment scope
+        {
+            offset = 0.0 0.0464 -0.0452,
+            rotate = 180.0 -0.2502 180.0,
+            scale = 0.89,
+        }
+        attachment world
+        {
+            offset = -0.0119 0.058 0.0,
+            rotate = 0.0 0.0 0.0,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = -0.0542 0.0363 0.0009,
+            rotate = 90.0038 0.2177 -90.9911,
+        }
+    }
+
     model VRReload_HuntingRifle_Back1
     {
         mesh = weapons/firearm/VRReload_HuntingRifle_Back1,
