@@ -612,8 +612,19 @@ def swing_out(parts_fixed,parts_cyl,R,sc,t,deg=85):
     for d in (deg,-deg):
         a=np.radians(d); v=C-pivot; nx=np.cos(a)*v[0]+np.sin(a)*v[2]
         if best is None or nx<best[0]: best=(nx,d)
-    print('  cylinder r %.4f swing %d deg'%(r,best[1]))
-    return [(x,None) for x in parts_fixed]+[(gun_rot_part(x,R,sc,t,pivot,best[1]),None) for x in parts_cyl]
+    sw=[gun_rot_part(x,R,sc,t,pivot,best[1]) for x in parts_cyl]
+    # the plain swing leaves the cylinder sunk ~3-5 mm into the frame's left side (VR test 2026-12-08, Python):
+    # slide it out along -x until it clears the frame beside it (middle of its length, its swung height band)
+    q,_=stack(sw); q=q@R.T*sc+t; qlo,qhi=q.min(0),q.max(0)
+    f,_=stack(parts_fixed); f=f@R.T*sc+t
+    y0,y1=lo[1]+0.25*(hi[1]-lo[1]),lo[1]+0.75*(hi[1]-lo[1])
+    band=f[(f[:,1]>y0)&(f[:,1]<y1)&(f[:,2]>qlo[2])&(f[:,2]<qhi[2])]
+    dx=0.0
+    if len(band): dx=min(0.0,band[:,0].min()-0.0015-r-(qlo[0]+qhi[0])/2)
+    if dx:
+        sh=np.array([dx,0,0]); sw=[Part(((x.pos@R.T*sc+t+sh-t)/sc)@R,x.nrm,x.uv,x.idx,x.region) for x in sw]
+    print('  cylinder r %.4f swing %d deg, slid out %.4f'%(r,best[1],dx))
+    return [(x,None) for x in parts_fixed]+[(x,None) for x in sw]
 
 def static_gun(label,name,model,template,tex,texsize,exclude=(),pick=0,muzzle_z=None,textured=True,keep=None,tilt_axis=None,masks=None,R=None,mirrored=False,cylinder=None):
     """one-piece replacement. textured: single baseColor texture (first image) for every material,
