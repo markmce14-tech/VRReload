@@ -778,8 +778,9 @@ def build_python():
     name='colt_python'; p=prims_by_name(G_(name))['studio_python.smd_ts_python_skin_0']
     cc=comps(p); cyl=np.zeros(len(p['idx']),bool)
     for c,(n,lo,hi) in comp_boxes(p,cc).items():
-        # cylinder (444), its rear ratchet halves (146, 78) and the ejector rod (108, on the cylinder axis)
-        if (n,round(lo[0],2)) in ((444,0.4),(146,1.04),(78,1.03),(108,-0.29)): cyl|=cc==c
+        # cylinder (444) and the ejector rod (108, on the cylinder axis). The rear pieces behind it (146, 78 tris)
+        # are the frame's recoil shield: they stay in the gun (VR test 2026-12-08)
+        if (n,round(lo[0],2)) in ((444,0.4),(108,-0.29)): cyl|=cc==c
     print('  cylinder tris',cyl.sum())
     static_gun('Colt Python',name,'VRReload_Python','M625_Revolver.x','VRReload_Python',(1024,1024),
                cylinder={'studio_python.smd_ts_python_skin_0':cyl})
